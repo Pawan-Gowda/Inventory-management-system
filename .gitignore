@@ -1,13 +1,20 @@
-# Python cache
-__pycache__/
-*.pyc
+    # Composer dependencies
+/vendor/
 
-# Virtual environments
-.venv/
-venv/
+# Logs and cache
+*.log
+*.cache
+tmp/
+cache/
 
-# Environment variables
+# IDE settings
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment file (contains database credentials)
 .env
 
-# VS Code config
-.vscode/
